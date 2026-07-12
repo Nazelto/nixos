@@ -53,6 +53,7 @@
           ./configuration.nix
           grub2-themes.nixosModules.default
           nixos-plymouth.nixosModules.default
+          inputs.niri-glass.nixosModules.default
           home-manager.nixosModules.home-manager
           {
             home-manager.useGlobalPkgs = true;
