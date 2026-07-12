@@ -21,6 +21,9 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    niri-glass = {
+      url = "github:zaroutt/niri-glass";
+    };
   };
 
   outputs =
@@ -32,6 +35,7 @@
       nixos-plymouth,
       home-manager,
       grub2-themes,
+      niri-glass,
       ...
     }:
     let
