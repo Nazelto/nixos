@@ -246,8 +246,25 @@
         "niri-glass": "niri-glass",
         "nixos-plymouth": "nixos-plymouth",
         "nixpkgs": "nixpkgs_3",
-        "noctalia": "noctalia"
+        "noctalia": "noctalia",
+        "v-analyzer": "v-analyzer"
       }
+    },
+    "v-analyzer": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "path": "./flake/v-analyzer",
+        "type": "path"
+      },
+      "original": {
+        "path": "./flake/v-analyzer",
+        "type": "path"
+      },
+      "parent": []
     },
     "xwayland-satellite-stable": {
       "flake": false,

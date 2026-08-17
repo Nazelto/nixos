@@ -24,6 +24,10 @@
     niri-glass = {
       url = "github:zaroutt/niri-glass";
     };
+    v-analyzer = {
+      url = "path:./flake/v-analyzer";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -36,6 +40,7 @@
       home-manager,
       grub2-themes,
       niri-glass,
+      v-analyzer,
       ...
     }:
     let
@@ -53,7 +58,7 @@
           ./configuration.nix
           grub2-themes.nixosModules.default
           nixos-plymouth.nixosModules.default
-          inputs.niri-glass.nixosModules.default
+          niri-glass.nixosModules.default
           home-manager.nixosModules.home-manager
           {
             home-manager.useGlobalPkgs = true;
@@ -64,6 +69,7 @@
             home-manager.sharedModules = [
               inputs.niri.homeModules.niri
               inputs.noctalia.homeModules.default
+              inputs.v-analyzer.homeModules.default
             ];
             home-manager.users.${username} = import ./home.nix;
           }
