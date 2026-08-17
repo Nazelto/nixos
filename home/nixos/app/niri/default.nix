@@ -1,4 +1,9 @@
-{ config, pkgs, ... }:
+{
+  config,
+  pkgs,
+  inputs,
+  ...
+}:
 
 {
   home.packages = with pkgs; [
@@ -14,7 +19,7 @@
 
   programs.niri = {
     enable = true;
-    package = pkgs.niri;
+    package = inputs.niri-glass.packages.${pkgs.stdenv.hostPlatform.system}.niri-glass;
     settings = {
       prefer-no-csd = true;
 
@@ -48,5 +53,6 @@
     ./outputs.nix
     ./inputs.nix
     ./waymon.nix
+    ./liquid-glass-kitty.nix
   ];
 }

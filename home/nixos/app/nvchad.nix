@@ -12,6 +12,7 @@
     # lsp
     # python
     basedpyright
+    pyrefly
     ruff
     #nix
     nixd
@@ -26,5 +27,8 @@
     rust-analyzer
     rustfmt
     clippy
+    # zip
+    unzip
+
   ];
 }

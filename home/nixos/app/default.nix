@@ -12,5 +12,6 @@
     ./noctalia
     ./inkscape.nix
     ./shell.nix
+    ./v-analyzer.nix
   ];
 }

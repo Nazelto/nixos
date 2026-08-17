@@ -7,5 +7,6 @@
     ./boot.nix
     ./network.nix
     ./sddm.nix
+    ./nvidia.nix
   ];
 }

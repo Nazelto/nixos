@@ -24,7 +24,7 @@
       foreground = "#dbe7ff";
 
       # 关键：透明度不要太低，否则会被 niri / wallpaper / blur 洗灰
-      background_opacity = "0.98";
+      background_opacity = "0.8";
       dynamic_background_opacity = "yes";
 
       # 建议关闭 kitty 侧 blur，请让 compositor 自己处理
