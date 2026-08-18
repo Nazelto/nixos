@@ -8,6 +8,8 @@
     noto-fonts-color-emoji
     # 中文友好
     sarasa-gothic
+    ibm-plex
+
   ];
 
   fonts.fontconfig = {
@@ -33,5 +35,5 @@
       ];
     };
   };
-  imports = [ ./input_method.nix ./gnome_ex.nix ];
+  imports = [ ./input_method.nix ];
 }

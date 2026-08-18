@@ -11,7 +11,7 @@
     };
 
     settings = {
-      # Wayland / niri 环境
+      # Wayland / COSMIC 环境
       linux_display_server = "wayland";
 
       ################################################################
@@ -23,13 +23,13 @@
       background = "#1f2335";
       foreground = "#dbe7ff";
 
-      # 关键：透明度不要太低，否则会被 niri / wallpaper / blur 洗灰
+      # 关键：透明度不要太低，否则会被壁纸 / blur 洗灰
       background_opacity = "0.8";
       dynamic_background_opacity = "yes";
 
       # 建议关闭 kitty 侧 blur，请让 compositor 自己处理
-      # 如果 niri/noctalia 有 tint/blur，这里开 blur 很容易灰
-      background_blur = 0;
+      # 如果桌面环境有 tint/blur，这里开 blur 很容易灰
+      background_blur = 1;
 
       # 防止 faint / inactive 文本变灰
       dim_opacity = "1.0";

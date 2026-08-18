@@ -8,8 +8,6 @@
     ./claude-code.nix
     ./lazygit.nix
     ./kitty.nix
-    ./niri
-    ./noctalia
     ./inkscape.nix
     ./shell.nix
     ./v-analyzer.nix
